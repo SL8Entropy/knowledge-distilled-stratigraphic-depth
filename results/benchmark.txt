@@ -1,0 +1,2 @@
+results/teacher_s1/model.pt: 53.57M parameters, cuda FP32 batch 1: median 63.0 ms, p95 212.0 ms
+results/student_s1/model.pt: 12.24M parameters, cuda FP32 batch 1: median 30.9 ms, p95 130.5 ms

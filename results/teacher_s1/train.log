@@ -1,0 +1,34 @@
+teacher seed 1: 618 train wells, 155 validation wells, encoder convnext_small.in12k_ft_in1k_384
+geo prior surface RMSE: train 12.4144, validation 11.5716
+epoch 1: loss=0.3706, regression=0.4032, slope=0.3414, alignment=4.8370, GR_penalty=0.7792, val_rmse_raw=15.0763, lr=2.00e-04
+epoch 5: loss=0.2870, regression=0.1921, slope=0.2016, alignment=3.8977, GR_penalty=0.4275, val_rmse_raw=14.8073, lr=1.99e-04
+epoch 10: loss=0.2619, regression=0.1281, slope=0.1268, alignment=3.6331, GR_penalty=0.4189, val_rmse_raw=13.4628, lr=1.98e-04
+epoch 15: loss=0.2439, regression=0.0834, slope=0.0895, alignment=3.4283, GR_penalty=0.3901, val_rmse_raw=9.0226, lr=1.95e-04
+epoch 20: loss=0.2433, regression=0.0983, slope=0.1087, alignment=3.3884, GR_penalty=0.4038, val_rmse_raw=6.5525, lr=1.91e-04
+epoch 25: loss=0.2352, regression=0.0663, slope=0.0680, alignment=3.3316, GR_penalty=0.3789, val_rmse_raw=5.9995, lr=1.87e-04
+epoch 30: loss=0.2373, regression=0.0740, slope=0.0871, alignment=3.3364, GR_penalty=0.3847, val_rmse_raw=5.6785, lr=1.81e-04
+epoch 35: loss=0.2342, regression=0.0676, slope=0.0698, alignment=3.3069, GR_penalty=0.4095, val_rmse_raw=5.6356, lr=1.74e-04
+epoch 40: loss=0.2337, regression=0.0731, slope=0.0797, alignment=3.2894, GR_penalty=0.3926, val_rmse_raw=5.5682, lr=1.67e-04
+epoch 45: loss=0.2335, regression=0.0724, slope=0.0689, alignment=3.2986, GR_penalty=0.3988, val_rmse_raw=5.5244, lr=1.59e-04
+epoch 50: loss=0.2253, regression=0.0559, slope=0.0558, alignment=3.1924, GR_penalty=0.4164, val_rmse_raw=5.4652, lr=1.50e-04
+epoch 55: loss=0.2253, regression=0.0524, slope=0.0573, alignment=3.2010, GR_penalty=0.3762, val_rmse_raw=5.2698, lr=1.41e-04
+epoch 60: loss=0.2202, regression=0.0477, slope=0.0506, alignment=3.1386, GR_penalty=0.3593, val_rmse_raw=5.3841, lr=1.31e-04
+epoch 65: loss=0.2196, regression=0.0425, slope=0.0489, alignment=3.1261, GR_penalty=0.3870, val_rmse_raw=5.4161, lr=1.21e-04
+epoch 70: loss=0.2150, regression=0.0308, slope=0.0355, alignment=3.0768, GR_penalty=0.3834, val_rmse_raw=5.4184, lr=1.11e-04
+epoch 75: loss=0.2211, regression=0.0517, slope=0.0600, alignment=3.1341, GR_penalty=0.3807, val_rmse_raw=5.3117, lr=1.00e-04
+epoch 80: loss=0.2182, regression=0.0430, slope=0.0457, alignment=3.1105, GR_penalty=0.3809, val_rmse_raw=5.3456, lr=8.98e-05
+epoch 85: loss=0.2139, regression=0.0361, slope=0.0406, alignment=3.0573, GR_penalty=0.3669, val_rmse_raw=5.3132, lr=7.95e-05
+epoch 90: loss=0.2140, regression=0.0328, slope=0.0373, alignment=3.0515, GR_penalty=0.4146, val_rmse_raw=5.1042, lr=6.94e-05
+epoch 95: loss=0.2144, regression=0.0381, slope=0.0420, alignment=3.0624, GR_penalty=0.3658, val_rmse_raw=5.0192, lr=5.97e-05
+epoch 100: loss=0.2148, regression=0.0376, slope=0.0377, alignment=3.0697, GR_penalty=0.3842, val_rmse_raw=4.8683, lr=5.04e-05
+epoch 105: loss=0.2168, regression=0.0439, slope=0.0539, alignment=3.0757, GR_penalty=0.3892, val_rmse_raw=4.7223, lr=4.16e-05
+epoch 110: loss=0.2133, regression=0.0341, slope=0.0418, alignment=3.0473, GR_penalty=0.3677, val_rmse_raw=4.9874, lr=3.35e-05
+epoch 115: loss=0.2116, regression=0.0366, slope=0.0377, alignment=3.0172, GR_penalty=0.4022, val_rmse_raw=4.9599, lr=2.61e-05
+epoch 120: loss=0.2096, regression=0.0254, slope=0.0331, alignment=3.0048, GR_penalty=0.3673, val_rmse_raw=4.9078, lr=1.96e-05
+epoch 125: loss=0.2085, regression=0.0269, slope=0.0334, alignment=2.9822, GR_penalty=0.3895, val_rmse_raw=4.9332, lr=1.39e-05
+epoch 130: loss=0.2087, regression=0.0271, slope=0.0312, alignment=2.9926, GR_penalty=0.3660, val_rmse_raw=4.8944, lr=9.12e-06
+epoch 135: loss=0.2093, regression=0.0320, slope=0.0471, alignment=2.9738, GR_penalty=0.3978, val_rmse_raw=4.8187, lr=5.38e-06
+epoch 140: loss=0.2106, regression=0.0311, slope=0.0384, alignment=3.0118, GR_penalty=0.3683, val_rmse_raw=4.7762, lr=2.68e-06
+epoch 145: loss=0.2085, regression=0.0224, slope=0.0338, alignment=2.9899, GR_penalty=0.3565, val_rmse_raw=4.7928, lr=1.05e-06
+epoch 150: loss=0.2089, regression=0.0283, slope=0.0354, alignment=2.9900, GR_penalty=0.3709, val_rmse_raw=4.7863, lr=5.00e-07
+selected 4.6916 (raw 4.7223 @ epoch 105), last 4.7863, late average 4.8588388768437065, geo prior 11.5716, 53,573,057 parameters

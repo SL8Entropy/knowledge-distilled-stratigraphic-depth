@@ -1,0 +1,36 @@
+student seed 1: 618 train wells, 155 validation wells, encoder fastvit_sa12.apple_dist_in1k
+geo prior surface RMSE: train 12.4144, validation 11.5716
+distilling from results/teacher_s1/model.pt (tau=2.0, lambda=1.0)
+epoch 1: loss=5.5866, regression=0.4080, alignment=4.9135, GR_penalty=0.7843, distill=5.2391, val_rmse_raw=15.2307, lr=2.00e-04
+epoch 5: loss=2.2737, regression=0.1852, alignment=3.9447, GR_penalty=0.4153, distill=2.0007, val_rmse_raw=15.0410, lr=1.99e-04
+epoch 10: loss=1.3739, regression=0.1071, alignment=3.6028, GR_penalty=0.4004, distill=1.1253, val_rmse_raw=11.1496, lr=1.98e-04
+epoch 15: loss=1.0277, regression=0.0754, alignment=3.3964, GR_penalty=0.3882, distill=0.7936, val_rmse_raw=7.0757, lr=1.95e-04
+epoch 20: loss=0.8533, regression=0.0841, alignment=3.3020, GR_penalty=0.4141, distill=0.6248, val_rmse_raw=6.1988, lr=1.91e-04
+epoch 25: loss=0.8017, regression=0.0543, alignment=3.2704, GR_penalty=0.4066, distill=0.5760, val_rmse_raw=6.0066, lr=1.87e-04
+epoch 30: loss=0.6975, regression=0.0616, alignment=3.2629, GR_penalty=0.3866, distill=0.4725, val_rmse_raw=5.8722, lr=1.81e-04
+epoch 35: loss=0.6305, regression=0.0459, alignment=3.1790, GR_penalty=0.4131, distill=0.4109, val_rmse_raw=6.0045, lr=1.74e-04
+epoch 40: loss=0.6293, regression=0.0563, alignment=3.2150, GR_penalty=0.3902, distill=0.4075, val_rmse_raw=5.8621, lr=1.67e-04
+epoch 45: loss=0.6040, regression=0.0534, alignment=3.2238, GR_penalty=0.3907, distill=0.3817, val_rmse_raw=5.9139, lr=1.59e-04
+epoch 50: loss=0.5819, regression=0.0530, alignment=3.1629, GR_penalty=0.4066, distill=0.3634, val_rmse_raw=5.7996, lr=1.50e-04
+epoch 55: loss=0.5616, regression=0.0465, alignment=3.1768, GR_penalty=0.3768, distill=0.3428, val_rmse_raw=5.6953, lr=1.41e-04
+epoch 60: loss=0.5055, regression=0.0409, alignment=3.1110, GR_penalty=0.3610, distill=0.2914, val_rmse_raw=5.4899, lr=1.31e-04
+epoch 65: loss=0.5111, regression=0.0383, alignment=3.0982, GR_penalty=0.3910, distill=0.2974, val_rmse_raw=5.3590, lr=1.21e-04
+epoch 70: loss=0.4583, regression=0.0335, alignment=3.0750, GR_penalty=0.3765, distill=0.2465, val_rmse_raw=5.2726, lr=1.11e-04
+epoch 75: loss=0.4837, regression=0.0453, alignment=3.1190, GR_penalty=0.3714, distill=0.2688, val_rmse_raw=5.2258, lr=1.00e-04
+epoch 80: loss=0.4563, regression=0.0448, alignment=3.1100, GR_penalty=0.3752, distill=0.2420, val_rmse_raw=5.3750, lr=8.98e-05
+epoch 85: loss=0.4361, regression=0.0352, alignment=3.0651, GR_penalty=0.3723, distill=0.2249, val_rmse_raw=5.1740, lr=7.95e-05
+epoch 90: loss=0.4503, regression=0.0336, alignment=3.0569, GR_penalty=0.4125, distill=0.2390, val_rmse_raw=5.3187, lr=6.94e-05
+epoch 95: loss=0.4308, regression=0.0374, alignment=3.0744, GR_penalty=0.3629, distill=0.2191, val_rmse_raw=5.3320, lr=5.97e-05
+epoch 100: loss=0.4232, regression=0.0341, alignment=3.0711, GR_penalty=0.3878, distill=0.2115, val_rmse_raw=5.2322, lr=5.04e-05
+epoch 105: loss=0.4231, regression=0.0435, alignment=3.1034, GR_penalty=0.3890, distill=0.2090, val_rmse_raw=5.1590, lr=4.16e-05
+epoch 110: loss=0.3939, regression=0.0393, alignment=3.0829, GR_penalty=0.3693, distill=0.1816, val_rmse_raw=5.0955, lr=3.35e-05
+epoch 115: loss=0.3828, regression=0.0384, alignment=3.0525, GR_penalty=0.4072, distill=0.1719, val_rmse_raw=5.0824, lr=2.61e-05
+epoch 120: loss=0.3822, regression=0.0304, alignment=3.0517, GR_penalty=0.3671, distill=0.1721, val_rmse_raw=5.0307, lr=1.96e-05
+epoch 125: loss=0.3747, regression=0.0341, alignment=3.0417, GR_penalty=0.3903, distill=0.1649, val_rmse_raw=5.0129, lr=1.39e-05
+epoch 130: loss=0.3637, regression=0.0328, alignment=3.0437, GR_penalty=0.3665, distill=0.1542, val_rmse_raw=5.0714, lr=9.12e-06
+epoch 135: loss=0.3707, regression=0.0395, alignment=3.0466, GR_penalty=0.4022, distill=0.1603, val_rmse_raw=5.0339, lr=5.38e-06
+epoch 140: loss=0.3737, regression=0.0345, alignment=3.0685, GR_penalty=0.3695, distill=0.1624, val_rmse_raw=5.0158, lr=2.68e-06
+epoch 145: loss=0.3735, regression=0.0286, alignment=3.0587, GR_penalty=0.3537, distill=0.1632, val_rmse_raw=5.0149, lr=1.05e-06
+epoch 150: loss=0.3809, regression=0.0304, alignment=3.0647, GR_penalty=0.3750, distill=0.1698, val_rmse_raw=5.0317, lr=5.00e-07
+structural reparameterization merged 33 multi-branch blocks
+selected 4.9797 (raw 5.0188 @ epoch 125), last 5.0317, late average 5.070941736483015, geo prior 11.5716, 12,235,233 parameters
